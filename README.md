@@ -75,3 +75,4 @@ Yes, both install into separate program folders and read separate settings direc
 Hitfilm, Hitfilm Pro, and Fxhome are trademarks of their respective owner. This page describes the Windows release of Hitfilm Pro 2024 and is not affiliated with or endorsed by the vendor. Feature availability can differ between license tiers and regional builds.
 
 <!-- m:49d75b46b8 -->
+
